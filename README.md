@@ -1,1 +1,1 @@
-# aydanalizade25-afk-holbertonschool-shell
+# holbertonschool-shell
