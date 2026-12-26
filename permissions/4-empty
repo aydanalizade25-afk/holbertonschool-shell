@@ -1,2 +1,2 @@
-#!/in/bash
-touch hellp
+#!/bin/bash
+touch hello
